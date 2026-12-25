@@ -1,5 +1,7 @@
-# gleb-web-portfolio
+# Gleb A. Voronkov — Personal Portfolio
 
-Interactive portfolio — live canvas PLER sphere, SVG diagrams, Syne/Figtree.
+Personal website and interactive portfolio for AI engineering, telecommunications, 3D/XR research, and signal processing.
 
-**Live:** https://glebvoronkov03.github.io/gleb-web-portfolio/
+**Live site:** https://glebvoronkov03.github.io/gleb-web-portfolio/
+
+**Source:** https://github.com/GlebVoronkov03/gleb-web-portfolio

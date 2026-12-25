@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ARTCam / CaT-3D — Gleb A. Voronkov</title>
+  <meta name="description" content="ARTCam and CaT-3D: XR virtual production and video-based character motion capture research." />
+  <meta property="og:title" content="ARTCam / CaT-3D — Gleb A. Voronkov" />
+  <meta property="og:description" content="XR virtual production · Character motion capture · Unreal Engine" />
+  <meta property="og:image" content="https://glebvoronkov03.github.io/gleb-web-portfolio/assets/covers/hero-cover.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("gv-theme");
+        if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", t);
+        var l = localStorage.getItem("gv-lang") || "en";
+        document.documentElement.setAttribute("lang", l === "zh" ? "zh-CN" : l);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="nav-brand" href="../index.html">Gleb A. Voronkov</a>
+    <div class="nav-links">
+      <a href="../index.html" data-nav="home" data-i18n="nav.home">Home</a>
+      <a href="../projects/index.html" data-nav="work" data-i18n="nav.work">Work</a>
+      <a href="../publications.html" data-nav="pubs" data-i18n="nav.pubs">Publications</a>
+      <a href="../about.html" data-nav="about" data-i18n="nav.about">About</a>
+      <a class="ext" href="https://github.com/GlebVoronkov03" target="_blank" rel="noopener">GitHub</a>
+      <a class="ext" href="https://www.linkedin.com/in/glebvoronkov/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="cv" href="../cv.html" data-i18n="nav.cv">CV</a>
+    </div>
+  </nav>
+</header>
+<section class="page-hero"><div class="wrap">
+  <p class="section-kicker">XR · Virtual production · Motion capture</p>
+  <h1>ARTCam / CaT-3D</h1>
+  <p class="tagline">Research and engineering for immersive video production and video-based character animation.</p>
+  <div class="link-row">
+    <a class="chip-link" href="../assets/papers/certificate-cat3d-2024682445.pdf" target="_blank" rel="noopener">Software certificate</a>
+    <a class="chip-link" href="../assets/papers/motion-capture-broadcast.pdf" target="_blank" rel="noopener">Related research paper</a>
+    <a class="chip-link secondary" href="../projects/index.html">All projects</a>
+  </div>
+</div></section>
+<main class="wrap">
+  <div class="cover-band reveal"><img src="../assets/covers/hero-cover.png" alt="ARTCam virtual production studio visual" /></div>
+  <section class="section-block prose reveal">
+    <p class="section-kicker">Overview</p>
+    <h2 class="section-title">From camera input to virtual production</h2>
+    <p>ARTCam explores an XR-oriented virtual production workflow, combining a virtual studio environment with video-based character motion capture. The work connects media production, 3D content, and real-time graphics, with Unreal Engine used for the virtual scene and character presentation.</p>
+    <h2>Research and engineering focus</h2>
+    <ul>
+      <li>Virtual studio concepts and augmented-reality production workflows.</li>
+      <li>Video-based character motion capture and animation transfer.</li>
+      <li>Integration of 3D assets and real-time scenes for broadcast-oriented content.</li>
+      <li>Evaluation of the capture and presentation workflow as an engineering system.</li>
+    </ul>
+    <h2>Public result</h2>
+    <p>The CaT-3D software is registered with Rospatent under certificate № 2024682445 (23 September 2024). The project also received first place in a student project competition.</p>
+  </section>
+  <section class="section-block reveal">
+    <p class="section-kicker">Documentation</p>
+    <h2 class="section-title">Certificate</h2>
+    <div class="cover-band"><img src="../assets/screenshots/certificate-cat3d.png" alt="CaT-3D software registration certificate" /></div>
+  </section>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div>© 2026 Gleb A. Voronkov · MTUCI</div>
+  <div><a href="../publications.html">Publications</a> · <a href="../about.html">About</a> · <a href="https://github.com/GlebVoronkov03">GitHub</a></div>
+</div></footer>
+<script src="../i18n.js"></script>
+<script src="../app.js"></script>
+</body></html>
