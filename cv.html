@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV — Gleb A. Voronkov</title>
+  <meta name="description" content="Curriculum vitae of Gleb A. Voronkov — AI engineering, telecommunications, 3D/XR research and signal processing." />
+  <meta property="og:title" content="CV — Gleb A. Voronkov" />
+  <meta property="og:description" content="AI engineering · telecommunications · 3D/XR research · signal processing" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .cv-sheet{max-width:920px;margin:2rem auto 5rem;padding:clamp(1.2rem,4vw,3rem);background:var(--surface);border:1px solid var(--line);border-radius:22px}
+    .cv-top{display:flex;justify-content:space-between;align-items:flex-start;gap:1.5rem;flex-wrap:wrap}
+    .cv-name{font:800 clamp(2.2rem,6vw,4rem)/1 Syne,sans-serif;letter-spacing:-.05em;margin:0}
+    .cv-role{color:var(--teal);font:500 .85rem "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;margin:.8rem 0}
+    .cv-links{display:flex;gap:.65rem;flex-wrap:wrap;font-size:.88rem;color:var(--muted)}
+    .cv-actions{display:flex;gap:.6rem;flex-wrap:wrap}
+    .cv-print{border:1px solid var(--line);background:var(--elev);color:var(--text);border-radius:999px;padding:.65rem 1rem;font:600 .85rem Figtree,sans-serif;cursor:pointer}
+    .cv-print:hover{border-color:var(--teal)}
+    .cv-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;margin-top:2rem}
+    .cv-section{margin:0 0 1.5rem}
+    .cv-section h2{font:700 1rem Syne,sans-serif;text-transform:uppercase;letter-spacing:.08em;padding-bottom:.55rem;border-bottom:1px solid var(--line);margin:0 0 .85rem}
+    .cv-item{margin:0 0 1rem}
+    .cv-item h3{font-size:.98rem;margin:0 0 .2rem}
+    .cv-meta{font:.76rem "JetBrains Mono",monospace;color:var(--muted);margin:0 0 .35rem}
+    .cv-item p,.cv-section p{font-size:.9rem;line-height:1.6;margin:.25rem 0}
+    .cv-list{margin:.35rem 0 0;padding-left:1.1rem;color:var(--muted);font-size:.88rem;line-height:1.65}
+    .cv-tags{display:flex;flex-wrap:wrap;gap:.4rem}
+    .cv-tags span{font:.72rem "JetBrains Mono",monospace;border:1px solid var(--line);padding:.35rem .55rem;border-radius:999px;color:var(--muted)}
+    @media(max-width:700px){.cv-grid{grid-template-columns:1fr;gap:.5rem}}
+    @media print{
+      @page{size:A4;margin:13mm}
+      body{background:#fff!important;color:#111!important}
+      .site-header,.site-footer,.page-hero,.cv-actions{display:none!important}
+      .cv-sheet{max-width:none;margin:0;padding:0;border:0;border-radius:0;background:#fff!important;color:#111!important}
+      .cv-name{font-size:30pt;color:#111!important}
+      .cv-role,.cv-meta,.cv-links,.cv-list,.cv-tags span{color:#333!important}
+      .cv-section h2{color:#111!important;border-color:#aaa}
+      .cv-item h3,.cv-item p,.cv-section p{color:#111!important}
+      a{color:#111!important;text-decoration:none}
+      .cv-item,.cv-section{break-inside:avoid}
+    }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <nav class="nav">
+    <a class="nav-brand" href="index.html">Gleb A. Voronkov</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="projects/index.html">Work</a><a href="publications.html">Publications</a><a href="about.html">About</a>
+      <a class="ext" href="https://github.com/GlebVoronkov03" target="_blank" rel="noopener">GitHub</a>
+      <a class="ext" href="https://www.linkedin.com/in/glebvoronkov/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="cv" href="cv.html">CV</a>
+    </div>
+  </nav>
+</header>
+<section class="page-hero"><div class="wrap"><p class="section-kicker">Curriculum vitae</p><h1>Engineering grounded in research.</h1><p class="tagline">Applied AI · Telecommunications · 3D/XR · Signal Processing</p></div></section>
+<main class="cv-sheet">
+  <div class="cv-top">
+    <div>
+      <h1 class="cv-name">Gleb A. Voronkov</h1>
+      <p class="cv-role">AI Engineer · Researcher</p>
+      <div class="cv-links">
+        <a href="mailto:glebvoronkov03@gmail.com">glebvoronkov03@gmail.com</a>
+        <a href="https://www.linkedin.com/in/glebvoronkov/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/GlebVoronkov03" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://orcid.org/0009-0006-5711-3817" target="_blank" rel="noopener">ORCID</a>
+        <a href="https://www.scopus.com/authid/detail.uri?authorId=59748438800" target="_blank" rel="noopener">Scopus</a>
+        <a href="https://scholar.google.com/citations?user=PxXLdyIAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+      </div>
+    </div>
+    <div class="cv-actions"><button class="cv-print" type="button" onclick="window.print()">Print / Save as PDF</button></div>
+  </div>
+  <div class="cv-grid">
+    <div>
+      <section class="cv-section">
+        <h2>Profile</h2>
+        <p>AI engineer and researcher working across applied machine learning, telecommunications, 3D/XR systems, and signal processing. Combines software engineering and experimental research, with a focus on measurable system behaviour, reproducible evaluation, and practical deployment.</p>
+      </section>
+      <section class="cv-section">
+        <h2>Experience</h2>
+        <div class="cv-item"><h3>PS Core Engineer — AI &amp; Automation · Beeline</h3><p class="cv-meta">Jun 2025 – Present</p><p>Engineering work at the intersection of mobile core networks, AI-assisted operations, and automation.</p></div>
+        <div class="cv-item"><h3>AI/ML Systems &amp; Solutions Engineer · Telcore</h3><p class="cv-meta">Jan 2026 – Nov 2026</p><p>Designed and implemented AI/ML system components, retrieval-augmented workflows, and engineering automation.</p></div>
+        <div class="cv-item"><h3>Research &amp; Engineering · MTUCI</h3><p class="cv-meta">2024 – Present</p><p>Research and development in 3D content quality assessment and signal processing.</p></div>
+        <div class="cv-item"><h3>Project Lead — ARTCam / CaT-3D · MTUCI</h3><p class="cv-meta">2023 – Present</p><p>XR virtual production and video-based character motion capture research and engineering.</p></div>
+      </section>
+      <section class="cv-section">
+        <h2>Selected research</h2>
+        <div class="cv-item"><h3>PLER: A Novel Full-Reference Metric for Evaluating the Geometric Fidelity of 3D Assets</h3><p class="cv-meta">IEEE conference proceedings · 2026 · <a href="https://doi.org/10.1109/IEEECONF68869.2026.11461193">DOI</a></p></div>
+        <div class="cv-item"><h3>Error Analysis of Generating 3D Models of Objects Using Various Hardware Systems</h3><p class="cv-meta">IEEE conference proceedings · 2025 · <a href="https://doi.org/10.1109/IEEECONF64229.2025.10948052">DOI</a></p></div>
+        <div class="cv-item"><h3>Research of Methods for Modeling User Assessments of 3D Content for Extended Reality Systems</h3><p class="cv-meta">IEEE conference proceedings · 2025 · <a href="https://doi.org/10.1109/IEEECONF64229.2025.10948103">DOI</a></p></div>
+        <div class="cv-item"><h3>Character Motion Capture for Broadcast Content Production</h3><p class="cv-meta">Journal article · 2025 · Vol. 16, No. 4, pp. 40–46</p></div>
+        <div class="cv-item"><h3>Model of a Virtual Video Content Production Studio Using Augmented Reality Technologies</h3><p class="cv-meta">Journal article · 2023 · Vol. 10, No. 2, pp. 111–118</p></div>
+        <div class="cv-item"><h3>Methodology for Reducing Detail by Regions of Interest</h3><p class="cv-meta">Conference proceedings · 2023 · pp. 289–291</p></div>
+      </section>
+    </div>
+    <aside>
+      <section class="cv-section">
+        <h2>Education</h2>
+        <div class="cv-item"><h3>MSc, Radiotechnics</h3><p class="cv-meta">Moscow Technical University of Communications and Informatics (MTUCI)</p></div>
+        <div class="cv-item"><h3>BSc, Infocommunication Technologies and Communication Systems</h3><p class="cv-meta">MTUCI · Graduated with honours</p></div>
+      </section>
+      <section class="cv-section">
+        <h2>Technical areas</h2>
+        <div class="cv-tags">
+          <span>Python</span><span>PyTorch</span><span>LLM / RAG</span><span>LangChain</span><span>LangGraph</span><span>FastAPI</span><span>Ollama</span><span>Chroma</span><span>Open3D</span><span>Trimesh</span><span>Unreal Engine</span><span>NumPy</span><span>SciPy</span><span>PyQt</span><span>DSP</span><span>3D Computer Vision</span>
+        </div>
+      </section>
+      <section class="cv-section">
+        <h2>Software registration</h2>
+        <div class="cv-item"><h3>CaT-3D — Video-Based Character Motion Capture for Unreal Engine</h3><p class="cv-meta">Russian Software Registration No. 2024682445 · 23 Sep 2024</p><p><a href="assets/papers/certificate-cat3d-2024682445.pdf">Registration certificate</a></p></div>
+      </section>
+      <section class="cv-section">
+        <h2>Recognition</h2>
+        <div class="cv-item"><h3>Alpha Bank Scholarship</h3><p class="cv-meta">2026</p></div>
+        <div class="cv-item"><h3>Top 1000 Student Startups</h3><p class="cv-meta">Rank 182</p></div>
+        <div class="cv-item"><h3>ARTCam project competition</h3><p class="cv-meta">1st place</p></div>
+      </section>
+      <section class="cv-section">
+        <h2>Research identifiers</h2>
+        <p>ORCID: 0009-0006-5711-3817</p><p>Scopus Author ID: 59748438800</p><p>eLibrary SPIN: 3013-4321</p><p>eLibrary AuthorID: 1255375</p>
+      </section>
+    </aside>
+  </div>
+  <p class="cv-meta">This web CV is maintained alongside the portfolio. Use “Print / Save as PDF” to export the current version.</p>
+</main>
+<footer class="site-footer"><div class="wrap"><div>© 2026 Gleb A. Voronkov · MTUCI</div><div><a href="index.html">Portfolio</a> · <a href="publications.html">Publications</a></div></div></footer>
+</body></html>
