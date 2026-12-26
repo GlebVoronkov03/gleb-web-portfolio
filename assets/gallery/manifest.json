@@ -2,7 +2,7 @@
   "pler": [
     {
       "file": "01-comparison.png",
-      "caption": "Result — mesh comparison (эталон vs искажение / reference vs distorted)",
+      "caption": "Result — reference vs. distorted mesh comparison",
       "bytes": 530895
     },
     {
@@ -54,7 +54,7 @@
     },
     {
       "file": "06-ui.png",
-      "caption": "UI — Streamlit live capture",
+      "caption": "UI — Streamlit research interface",
       "bytes": 144415
     }
   ],
@@ -73,12 +73,12 @@
   "ai-team": [
     {
       "file": "01-ui.png",
-      "caption": "UI — orchestrator form live capture",
+      "caption": "UI — orchestrator form prototype",
       "bytes": 47788
     },
     {
       "file": "03-verify.png",
-      "caption": "UI — team result live capture",
+      "caption": "UI — verifier and team-result prototype",
       "bytes": 29176
     }
   ],
